@@ -1,0 +1,11 @@
+---
+name: Lumerical FDTD
+category: Interactive Apps
+subcategory: "02. Physics, Biophysics, and Chemistry"
+role: batch_connect
+description: |
+  Ansys Lumerical FDTD is the gold-standard for modeling photonic components,
+  processes, and materials. The integrated design environment provides scripting
+  capability, advanced post-processing, and optimization methods.
+tile:
+  sub_caption: ""
